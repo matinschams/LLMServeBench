@@ -1,0 +1,18 @@
+model: "gpt2"
+warmup_iterations: 3
+benchmark_iterations: 10
+max_new_tokens: 50
+prompt: "The future of artificial intelligence is"
+scenarios:
+  - batch_size: 1
+    seq_length: 128
+    dtype: fp16
+  - batch_size: 4
+    seq_length: 128
+    dtype: fp16
+  - batch_size: 1
+    seq_length: 512
+    dtype: fp16
+  - batch_size: 1
+    seq_length: 128
+    dtype: int8
